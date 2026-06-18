@@ -147,3 +147,17 @@ body::before {
 section {
   position: relative;
 }
+
+/* ─── Mobile Responsive Utilities ─── */
+@media (max-width: 768px) {
+  /* Prevent horizontal overflow everywhere */
+  * {
+    max-width: 100%;
+  }
+
+  /* Tighten section padding on mobile */
+  section {
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+  }
+}

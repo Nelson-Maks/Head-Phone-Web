@@ -104,6 +104,7 @@ export default function Home() {
 
           {/* ── INTRO TEXT (visible at start) ── */}
           <motion.div
+            className="hero-intro-text"
             style={{
               position: 'absolute',
               left: 'clamp(24px, 6vw, 96px)',
@@ -136,7 +137,7 @@ export default function Home() {
               style={{
                 fontFamily: 'Inter, sans-serif',
                 fontWeight: 900,
-                fontSize: 'clamp(52px, 8vw, 112px)',
+                fontSize: 'clamp(48px, 8vw, 112px)',
                 letterSpacing: '-0.05em',
                 lineHeight: '0.95',
                 color: '#f0f0f0',
@@ -214,6 +215,7 @@ export default function Home() {
 
           {/* ── MID-SCROLL TEXT (around the peak of rotation) ── */}
           <motion.div
+            className="hero-mid-text"
             style={{
               position: 'absolute',
               right: 'clamp(24px, 6vw, 96px)',
@@ -269,6 +271,7 @@ export default function Home() {
 
           {/* ── END-SCROLL TEXT (final frame reveal) ── */}
           <motion.div
+            className="hero-end-text"
             style={{
               position: 'absolute',
               left: 'clamp(24px, 6vw, 96px)',
@@ -339,6 +342,33 @@ export default function Home() {
               Explore
             </motion.a>
           </motion.div>
+
+          {/* Mobile responsive styles for hero text */}
+          <style>{`
+            @media (max-width: 768px) {
+              .hero-intro-text {
+                left: 20px !important;
+                right: 20px !important;
+                bottom: 12% !important;
+                max-width: calc(100% - 40px) !important;
+              }
+              .hero-mid-text {
+                right: 20px !important;
+                left: 20px !important;
+                top: auto !important;
+                bottom: 12% !important;
+                text-align: left !important;
+                max-width: calc(100% - 40px) !important;
+              }
+              .hero-end-text {
+                left: 20px !important;
+                right: 20px !important;
+                top: auto !important;
+                bottom: 12% !important;
+                max-width: calc(100% - 40px) !important;
+              }
+            }
+          `}</style>
         </div>
       </div>
 

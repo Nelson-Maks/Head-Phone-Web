@@ -213,6 +213,7 @@ export default function FeaturesSection() {
             margin: '0 auto',
             padding: '0 48px',
           }}
+          className="features-inner"
         >
           {/* Section header */}
           <motion.div
@@ -288,6 +289,14 @@ export default function FeaturesSection() {
             ))}
           </div>
         </div>
+
+        <style>{`
+          @media (max-width: 768px) {
+            .features-inner {
+              padding: 0 20px !important;
+            }
+          }
+        `}</style>
       </section>
 
       {/* Design Section - Alternating layout */}
@@ -515,6 +524,7 @@ export default function FeaturesSection() {
             .design-grid {
               grid-template-columns: 1fr !important;
               gap: 40px !important;
+              padding: 0 20px !important;
             }
           }
         `}</style>
@@ -524,12 +534,13 @@ export default function FeaturesSection() {
       <section
         id="buy"
         style={{
-          padding: '160px 48px',
+          padding: '120px 48px',
           textAlign: 'center',
           position: 'relative',
           overflow: 'hidden',
           borderTop: '1px solid rgba(255,255,255,0.04)',
         }}
+        className="buy-section"
       >
         {/* Radial glow */}
         <div
@@ -691,6 +702,14 @@ export default function FeaturesSection() {
             </motion.a>
           </div>
         </motion.div>
+
+        <style>{`
+          @media (max-width: 768px) {
+            .buy-section {
+              padding: 80px 20px !important;
+            }
+          }
+        `}</style>
       </section>
 
       {/* Footer */}
@@ -704,6 +723,7 @@ export default function FeaturesSection() {
           flexWrap: 'wrap',
           gap: '16px',
         }}
+        className="site-footer"
       >
         <div
           style={{
@@ -755,6 +775,17 @@ export default function FeaturesSection() {
           ))}
         </div>
       </footer>
+
+      <style>{`
+        @media (max-width: 768px) {
+          .site-footer {
+            padding: 32px 20px !important;
+            flex-direction: column !important;
+            align-items: flex-start !important;
+            gap: 24px !important;
+          }
+        }
+      `}</style>
     </>
   )
 }
